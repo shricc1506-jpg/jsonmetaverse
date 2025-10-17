@@ -1,0 +1,47 @@
+{
+  "ShopID": "S001",
+  "ShopName": "Modern Living",
+  "ShopTransform": {
+    "Location": { "X": 200, "Y": 300, "Z": 0 },
+    "Rotation": { "Pitch": 0, "Yaw": 90, "Roll": 0 },
+    "Scale": { "X": 1, "Y": 1, "Z": 1 }
+  },
+  "Products": [
+    {
+      "ProductID": "P001",
+      "Name": "Sofa",
+      "ModelPath": "C:\Users\shric\Documents\Unreal Projects\json\Content\Eco_Building_Grid_005.uasset",
+      "Location": { "X": 1860, "Y": 1220, "Z": 0 },
+      "Rotation": { "Pitch": 0, "Yaw": 0, "Roll": 0 },
+      "Scale": { "X": 0.0675, "Y": 0.0675, "Z": 0.0675 },
+      "Material": "Velvet_Blue"
+    },
+    {
+      "ProductID": "P002",
+      "Name": "Center Table",
+      "ModelPath": "C:\Users\shric\Documents\Unreal Projects\json\Content\Bush_06_031.uasset",
+      "Location": { "X": 0, "Y": 150, "Z": 0 },
+      "Rotation": { "Pitch": 0, "Yaw": 45, "Roll": 0 },
+      "Scale": { "X": 1, "Y": 1, "Z": 1 },
+      "Material": "Wood_Oak"
+    },
+    {
+      "ProductID": "P003",
+      "Name": "Carpet",
+      "ModelPath": "/Game/Models/Decor/Carpet01.Carpet01",
+      "Location": { "X": 0, "Y": 0, "Z": -2 },
+      "Rotation": { "Pitch": 0, "Yaw": 0, "Roll": 0 },
+      "Scale": { "X": 2, "Y": 2, "Z": 1 },
+      "Material": "Persian_Red"
+    },
+    {
+      "ProductID": "P004",
+      "Name": "Lamp",
+      "ModelPath": "/Game/Models/Decor/Lamp01.Lamp01",
+      "Location": { "X": -100, "Y": -150, "Z": 0 },
+      "Rotation": { "Pitch": 0, "Yaw": 0, "Roll": 0 },
+      "Scale": { "X": 1, "Y": 1, "Z": 1 },
+      "Material": "Metal_Black"
+    }
+  ]
+}
